@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jennie's Little Corner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>jennie's little corner ♡</h1>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#creative">Creative Side</a>
+            <a href="#tech">Tech Journey</a>
+            <a href="#contact">Contact</a>
+            <a href="creative.html">Creative Studio ♡</a>
+            <a href="journal.html">Little Journal ♡</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-text">
+                <p class="small-heading">WELCOME TO MY LITTLE WORLD</p>
+                <h2>Hi, I'm Jennie! ♡</h2>
+                <p>Student, creator and a girl with too many ideas.</p>
+                <a href="#about" class="explore-btn">Explore my world ↓</a>
+            </div>
+
+            <div class="avatar">
+                <img src="./avatar.png" alt="Jenny's cartoon avatar" width="260">
+            </div>
+        </section>
+
+        <section class="moodboard">
+
+            <div class="moodboard-heading">
+                <p>✧ A COLLECTION OF LITTLE THINGS ✧</p>
+                <h2>Pieces of my world ♡</h2>
+                <p>Things I love, things I'm learning and things that inspire me.</p>
+            </div>
+
+            <div class="moodboard-grid">
+
+                <div class="mood-card card-one">
+                    <img src="avatar.png" alt="My illustrated avatar">
+                    <h3>that's me ♡</h3>
+                    <p>Just figuring life out.</p>
+                </div>
+
+                <div class="mood-card">
+                    <img src="images/my photo.jpeg" alt="A picture of Jenny">
+                    <h3>a little moment ♡</h3>
+                    <p>Just me, being me.</p>
+                </div>
+
+                <div class="mood-card">
+                    <img src="images/college.jpeg" alt="A college memory">
+                    <h3>college days ♡</h3>
+                    <p>Little memories from campus.</p>
+                </div>
+
+                <div class="mood-card card-two">
+                    <span>✿</span>
+                    <h3>creative soul</h3>
+                    <p>Art, ideas & content.</p>
+                </div>
+
+                <div class="mood-card card-three">
+                    <span>⌨</span>
+                    <h3>tech girl era</h3>
+                    <p>Learning AI, Python & code.</p>
+                </div>
+
+                <div class="mood-card card-four">
+                    <span>♡</span>
+                    <h3>little reminders</h3>
+                    <p>Dream big. Start small.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>A little about me</h2>
+            <p>I'm a Computer Engineering student exploring technology, creativity and everything in between.</p>
+        </section>
+
+        <section id="creative">
+            <h2>My creative side ✿</h2>
+            <p>Content creation, painting, ideas and little moments of inspiration.</p>
+        </section>
+
+        <section id="tech">
+            <h2>My tech journey 💻</h2>
+            <p>Currently learning HTML, CSS, JavaScript, Python and AI.</p>
+
+            <div class="tech-game-link">
+                <h3>♡ Need a little break?</h3>
+                <p>Challenge Mochi to a game of Tic-Tac-Toe!</p>
+                <a href="game.html">Play with Mochi ♡</a>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Let's connect ♡</h2>
+            <button onclick="sayHello()">Contact Me</button>
+        </section>
+
+    </main>
+
+    <!-- 3D MOCHI ASSISTANT -->
+    <div id="mochi-assistant">
+
+        <div id="mochi-stage">
+            <canvas id="mochi-canvas"></canvas>
+        </div>
+
+        <div id="mochi-message">
+            Hi! I'm Mochi ♡
+        </div>
+
+    </div>
+
+    <!-- MOCHI CHAT WINDOW -->
+    <div id="mochi-chat">
+
+        <div class="mochi-chat-header">
+            <div>
+                <strong>Mochi ♡</strong>
+                <small>Your little friendly guide</small>
+            </div>
+
+            <button type="button" id="mochi-close">×</button>
+        </div>
+
+        <div id="mochi-chat-messages">
+
+            <div class="mochi-bubble">
+                Hiii! I'm Mochi ♡
+
+                I'm your little companion here.
+                What would you like to explore today?
+            </div>
+
+        </div>
+
+        <form id="mochi-chat-form">
+
+            <input
+                type="text"
+                id="mochi-chat-input"
+                placeholder="Say something to Mochi..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" id="mochi-send">↑</button>
+
+        </form>
+
+    </div>
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="script.js"></script>
+    <script src="mochi-chat.js"></script>
+    <script type="module" src="mochi/mochi.js"></script>
+
+</body>
+</html>

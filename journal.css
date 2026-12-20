@@ -1,0 +1,506 @@
+
+/* GENERAL DESIGN */
+
+:root {
+    --lavender: #e6d8f5;
+    --pink: #f8dce8;
+    --dark-pink: #bd8ca9;
+    --dark: #493c4c;
+    --cream: #fffaf4;
+    --white: #fffdfd;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f8eff7;
+    background-image: radial-gradient(#e7d7e9 1px, transparent 1px);
+    background-size: 22px 22px;
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* HEADER */
+
+.journal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #fffaff;
+    border-bottom: 1px solid #eaddeb;
+    gap: 15px;
+}
+
+.back-link {
+    color: #84678f;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.journal-header span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #ad87a5;
+}
+
+/* MAIN */
+
+.journal {
+    width: min(900px, 90%);
+    margin: 45px auto;
+}
+
+.welcome {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.eyebrow,
+.section-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #a17da9;
+    font-weight: bold;
+}
+
+.welcome h1 {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(38px, 7vw, 65px);
+    margin: 10px 0;
+    color: #765a84;
+}
+
+.welcome h1 span {
+    color: #d99fbd;
+}
+
+.welcome > p:not(.eyebrow) {
+    color: #907d91;
+    font-size: 14px;
+}
+
+.decoration {
+    margin-top: 20px;
+    color: #bd94b9;
+    font-size: 23px;
+}
+
+/* PAPER CARDS */
+
+.paper {
+    position: relative;
+    background: var(--cream);
+    padding: 35px;
+    margin-bottom: 45px;
+    border: 1px solid #eadde5;
+    box-shadow: 5px 8px 20px rgba(90, 60, 90, 0.08);
+    border-radius: 4px;
+}
+
+.paper h2,
+.sticky-section h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 36px;
+    font-weight: 600;
+    color: #795d88;
+    margin: 8px 0;
+}
+
+.tape {
+    position: absolute;
+    top: -12px;
+    left: 42%;
+    width: 105px;
+    height: 27px;
+    background: rgba(230, 216, 245, 0.8);
+    transform: rotate(-3deg);
+}
+
+.pink-tape {
+    background: rgba(248, 220, 232, 0.85);
+}
+
+.helper-text {
+    color: #9d8b9c;
+    font-size: 13px;
+}
+
+/* INPUTS */
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #eadce9;
+    border-radius: 10px;
+    background: #fffdfd;
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #c6a6d6;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+#diary-title,
+#memory-title {
+    margin-bottom: 12px;
+}
+
+.main-button {
+    border: none;
+    background: #e6d8f5;
+    color: #634b73;
+    border-radius: 25px;
+    padding: 12px 22px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.main-button:hover {
+    background: #d8c1ed;
+    transform: translateY(-2px);
+}
+
+#diary-form .main-button,
+#memory-form .main-button {
+    margin-top: 12px;
+}
+
+/* MOOD TRACKER */
+
+.mood-section {
+    text-align: center;
+}
+
+.mood-options {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.mood-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    padding: 13px;
+    min-width: 80px;
+    background: #fff;
+    border: 1px solid #eee0ed;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.mood-btn span {
+    font-size: 11px;
+    color: #806c83;
+}
+
+.mood-btn:hover,
+.mood-btn.selected {
+    background: #f3e7f6;
+    border: 2px solid #c7a6d8;
+}
+
+#mood-message {
+    color: #a17da9;
+    font-size: 13px;
+}
+
+/* DIARY ENTRIES */
+
+.diary-list {
+    display: grid;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.diary-entry {
+    padding: 20px;
+    background: #f9eff7;
+    border-left: 4px solid #d9b4d5;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.diary-entry h3 {
+    font-family: 'Caveat', cursive;
+    font-size: 26px;
+    margin: 0 0 8px;
+    color: #795d88;
+}
+
+.entry-date {
+    color: #a68ba4;
+    font-size: 11px;
+}
+
+.diary-entry p {
+    white-space: pre-wrap;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* STICKY NOTE WALL */
+
+.sticky-section {
+    margin: 60px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.section-heading > p:last-child {
+    font-size: 13px;
+    color: #917f92;
+}
+
+.sticky-form {
+    background: #fffaff;
+    padding: 22px;
+    border-radius: 15px;
+    border: 1px solid #eaddeb;
+    margin-bottom: 30px;
+}
+
+.sticky-controls {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.sticky-controls select {
+    max-width: 200px;
+}
+
+.sticky-wall {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 22px;
+}
+
+.sticky-note {
+    min-height: 165px;
+    padding: 22px;
+    position: relative;
+    box-shadow: 3px 6px 12px rgba(70, 50, 70, 0.12);
+    transform: rotate(-1deg);
+    overflow-wrap: anywhere;
+}
+
+.sticky-note:nth-child(even) {
+    transform: rotate(1.5deg);
+}
+
+.sticky-note p {
+    white-space: pre-wrap;
+    line-height: 1.6;
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    margin-top: 8px;
+}
+
+.sticky-note small {
+    color: #8b788d;
+    font-size: 10px;
+}
+
+.yellow {
+    background: #fff1b8;
+}
+
+.pink {
+    background: #fbdce8;
+}
+
+.lavender {
+    background: #e9dcfa;
+}
+
+.green {
+    background: #dff0df;
+}
+
+/* MEMORY WALL */
+
+.memory-wall {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.memory-card {
+    padding: 13px;
+    background: white;
+    box-shadow: 3px 5px 15px rgba(70, 50, 70, 0.12);
+    transform: rotate(-1deg);
+    overflow-wrap: anywhere;
+}
+
+.memory-card:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.memory-photo-placeholder {
+    min-height: 125px;
+    background: #f4e8f3;
+    display: grid;
+    place-items: center;
+    color: #b18caf;
+    font-size: 35px;
+}
+
+.memory-card h3 {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    margin: 12px 0 4px;
+    color: #795d88;
+}
+
+.memory-card p {
+    font-size: 13px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.memory-card small {
+    font-size: 10px;
+    color: #a68ba4;
+}
+
+/* DELETE BUTTON */
+
+.delete-button {
+    border: none;
+    background: rgba(255,255,255,0.65);
+    color: #946c8b;
+    border-radius: 15px;
+    padding: 7px 12px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 11px;
+}
+
+.delete-button:hover {
+    background: white;
+}
+
+/* FOOTER */
+
+.journal-footer {
+    text-align: center;
+    padding: 35px 10px;
+    color: #9b819e;
+}
+
+.journal-footer h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 32px;
+    color: #80638e;
+}
+
+.journal-footer span {
+    font-size: 23px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .journal-header {
+        padding: 17px 5%;
+        flex-direction: column;
+    }
+
+    .journal {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .paper {
+        padding: 25px 18px;
+    }
+
+    .sticky-controls {
+        flex-direction: column;
+    }
+
+    .sticky-controls select {
+        max-width: 100%;
+    }
+
+    .mood-btn {
+        min-width: 75px;
+    }
+}
+
+/* PHOTO MEMORY WALL */
+
+.upload-label {
+    display: block;
+    margin: 15px 0 8px;
+    padding: 15px;
+    text-align: center;
+    background: #f3e7f6;
+    border: 2px dashed #c9add5;
+    border-radius: 12px;
+    color: #80638e;
+    cursor: pointer;
+}
+
+#memory-image {
+    margin-bottom: 12px;
+    font-size: 12px;
+}
+
+.memory-photo {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    background: #f4e8f3;
+}
+
+.memory-photo-placeholder {
+    min-height: 190px;
+    background: #f4e8f3;
+    display: grid;
+    place-items: center;
+    color: #b18caf;
+    font-size: 35px;
+}
+
+.memory-card {
+    padding: 12px 12px 18px;
+    background: #fff;
+    box-shadow: 3px 6px 15px rgba(70, 50, 70, 0.13);
+    transition: transform 0.2s;
+}
+
+.memory-card:hover {
+    transform: rotate(0deg) translateY(-4px);
+}

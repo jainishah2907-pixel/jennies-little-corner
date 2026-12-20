@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenny's Creative Studio ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>jenny's creative studio ♡</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="creative.html">Creative Studio</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="studio-heading">
+            <p>✧ YOUR LITTLE SPACE TO CREATE ✧</p>
+            <h2>Let's make something pretty ♡</h2>
+            <p>Paint, experiment and let your imagination run wild.</p>
+        </section>
+
+        <section class="painting-area">
+            <h2>My little canvas ✿</h2>
+            <div class="paint-tools">
+                <div class="color-palette">
+    <button class="color-btn" data-color="#f8b8d0" style="background:#f8b8d0;"></button>
+    <button class="color-btn" data-color="#c9b5e8" style="background:#c9b5e8;"></button>
+    <button class="color-btn" data-color="#b5d8c8" style="background:#b5d8c8;"></button>
+    <button class="color-btn" data-color="#f7d9a6" style="background:#f7d9a6;"></button>
+    <button class="color-btn" data-color="#a9c7e8" style="background:#a9c7e8;"></button>
+    <button class="color-btn" data-color="#211b25" style="background:#211b25;"></button>
+</div>
+<div class="stamp-palette">
+    <button class="stamp-btn" data-stamp="♡">♡</button>
+    <button class="stamp-btn" data-stamp="☆">☆</button>
+    <button class="stamp-btn" data-stamp="✿">✿</button>
+    <button class="stamp-btn" data-stamp="🎀">🎀</button>
+    <button class="stamp-btn" data-stamp="✧">✧</button>
+</div>
+
+    <label>
+        Brush colour
+        <input type="color" id="brushColor" value="#b99bd8">
+    </label>
+
+    <label>
+        Brush size
+        <input type="range" id="brushSize" min="1" max="30" value="5">
+    </label>
+
+    <button id="eraserBtn" type="button">Eraser</button>
+    <button id="undoBtn" type="button">Undo</button>
+    <button id="clearBtn" type="button">Clear</button>
+    <button id="saveBtn" type="button">Save Art ♡</button>
+
+</div>
+
+            <div class="canvas-board">
+                <canvas id="paintCanvas"></canvas>
+            </div>
+
+        </section>
+    </main>
+    <script src="paint.js"></script>
+</body>
+</html>

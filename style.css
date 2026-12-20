@@ -1,0 +1,881 @@
+
+
+/* COLOUR PALETTE */
+:root {
+    --lavender: #e6d8f5;
+    --pink: #f8dce8;
+    --dark: #211b25;
+    --white: #fffaff;
+}
+
+/* GENERAL DESIGN */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background-color: var(--white);
+    color: var(--dark);
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 25px;
+    background-color: var(--lavender);
+    border-radius: 20px;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+nav a {
+    color: var(--dark);
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 35px 0;
+    padding: 55px 30px;
+    background-color: var(--pink);
+    border-radius: 30px;
+}
+
+.hero-text {
+    max-width: 450px;
+}
+
+.small-heading {
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h2 {
+    font-size: 50px;
+    margin: 15px 0;
+}
+
+.avatar {
+    width: 260px;
+    height: 300px;
+    overflow: hidden;
+    background-color: var(--lavender);
+    border: 4px solid white;
+    border-radius: 45% 45% 20px 20px;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* BUTTON */
+.explore-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 22px;
+    background-color: var(--dark);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+button {
+    padding: 14px 25px;
+    background-color: var(--dark);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* CONTENT SECTIONS */
+section:not(.hero) {
+    padding: 35px;
+    margin: 25px 0;
+    border-radius: 25px;
+}
+
+#about {
+    background-color: var(--lavender);
+}
+
+#creative {
+    background-color: var(--pink);
+}
+
+#tech {
+    background-color: #eee7f5;
+}
+
+#contact {
+    background-color: var(--lavender);
+    text-align: center;
+}
+
+/* HOVER EFFECTS */
+nav a:hover,
+.explore-btn:hover,
+button:hover {
+    opacity: 0.7;
+}
+.avatar {
+    overflow: hidden;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* PINTEREST MOODBOARD */
+
+.moodboard {
+    margin: 60px 0;
+    padding: 30px 15px;
+}
+
+.moodboard-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.moodboard-heading > p:first-child {
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.moodboard-heading h2 {
+    font-size: 38px;
+    font-family: Georgia, serif;
+}
+
+.moodboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 850px;
+    margin: auto;
+    align-items: start;
+}
+
+.mood-card {
+    padding: 20px;
+    border-radius: 25px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.mood-card:hover {
+    transform: translateY(-7px) rotate(-1deg);
+}
+
+.mood-card img {
+    width: 100%;
+    border-radius: 18px;
+    display: block;
+}
+
+.mood-card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+}
+
+.mood-card p {
+    font-size: 14px;
+}
+
+.card-one {
+    background: #e6d8f5;
+}
+
+.card-two {
+    background: #f8dce8;
+    margin-top: 45px;
+}
+
+.card-three {
+    background: #211b25;
+    color: white;
+    margin-top: -25px;
+}
+
+.card-four {
+    background: #f1e8fa;
+    margin-top: 20px;
+}
+
+.mood-card span {
+    font-size: 45px;
+}
+
+@media (max-width: 600px) {
+    .moodboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-two,
+    .card-three,
+    .card-four {
+        margin-top: 0;
+    }
+}
+/* MY PERSONAL PHOTO CARD */
+.mood-card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border: 6px solid white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+.mood-card:nth-child(2) {
+    background-color: #f8dce8;
+    padding: 18px;
+    transform: rotate(2deg);
+}
+
+.mood-card:nth-child(2) img {
+    border: 8px solid white;
+    border-radius: 5px;
+}
+
+.mood-card:nth-child(2):hover {
+    transform: rotate(0deg) scale(1.03);
+}
+.mood-card:nth-child(2) {
+    width: 90%;
+    justify-self: center;
+}
+/* COLLEGE PHOTO CARD */
+.mood-card:nth-child(3) {
+    width: 85%;
+    justify-self: center;
+    border-radius: 40px 40px 15px 15px;
+    background-color: #eee7f5;
+}
+
+.mood-card:nth-child(3) img {
+    height: 180px;
+    object-fit: cover;
+    border-radius: 35px 35px 10px 10px;
+}
+/* FIX COLLEGE PHOTO CARD */
+.mood-card:nth-child(3) {
+    width: 100%;
+    margin: 0;
+    padding: 14px;
+    border-radius: 20px;
+    background-color: #eee7f5;
+    transform: none;
+}
+
+.mood-card:nth-child(3) img {
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* REDUCE EMPTY SPACE */
+.moodboard-grid {
+    row-gap: 10px;
+}
+.mood-card:nth-child(3):hover {
+    transform: translateY(-7px) rotate(-1deg);
+}
+.mood-card:nth-child(3) {
+    transform: rotate(-2deg);
+}
+
+.mood-card:nth-child(3):hover {
+    transform: translateY(-7px) rotate(0deg);
+}
+/* CUTE CAT STICKER */
+.mood-card:nth-child(3) {
+    position: relative;
+}
+
+.mood-card:nth-child(3)::before {
+    content: "🐱";
+    position: absolute;
+    top: -28px;
+    left: -15px;
+    font-size: 32px;
+    z-index: 5;
+    transform: rotate(-15deg);
+}
+.mood-card:nth-child(3) img {
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+}
+.mood-card:nth-child(3) {
+    overflow: visible;
+    position: relative;
+}
+
+.mood-card:nth-child(3)::before {
+    content: "🐈";
+    position: absolute;
+    top: -55px;
+    left: 45%;
+    font-size: 42px;
+    z-index: 10;
+    transform: rotate(-12deg);
+}
+.mood-card:nth-child(3)::before {
+    content: none;
+}
+/* PINTEREST MASONRY LAYOUT */
+.moodboard-grid {
+    display: block;
+    column-count: 2;
+    column-gap: 30px;
+    max-width: 1000px;
+}
+
+.mood-card {
+    display: inline-block;
+    width: 100%;
+    margin: 0 0 25px;
+    break-inside: avoid;
+    vertical-align: top;
+}
+
+/* REMOVE OLD SPACING */
+.card-two,
+.card-three,
+.card-four {
+    margin-top: 0;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .moodboard-grid {
+        column-count: 1;
+    }
+}
+/* SCRAPBOOK EFFECTS */
+.mood-card {
+    box-shadow: 0 8px 25px rgba(50, 30, 60, 0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    position: relative;
+}
+
+/* DIFFERENT CARD ANGLES */
+.mood-card:nth-child(1) {
+    transform: rotate(-1deg);
+}
+
+.mood-card:nth-child(2) {
+    transform: rotate(1deg);
+}
+
+.mood-card:nth-child(4) {
+    transform: rotate(-1.5deg);
+}
+
+/* HOVER MOVEMENT */
+.mood-card:hover {
+    transform: translateY(-8px) rotate(0deg) scale(1.01);
+    box-shadow: 0 15px 30px rgba(50, 30, 60, 0.15);
+    z-index: 2;
+}
+
+/* PHOTO ZOOM */
+.mood-card img {
+    transition: transform 0.4s ease;
+}
+
+.mood-card:hover img {
+    transform: scale(1.025);
+}
+/* CREATIVE STUDIO PAGE */
+
+.studio-heading {
+    text-align: center;
+    background: #f8dce8;
+    padding: 45px 20px;
+    border-radius: 30px;
+    margin: 35px 0;
+}
+
+.studio-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+}
+
+.studio-heading p:first-child {
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.painting-area {
+    background: #e6d8f5;
+    padding: 30px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.canvas-board {
+    background: white;
+    border: 8px solid #d4bce9;
+    outline: 3px solid #f3b9d3;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 20px auto;
+    max-width: 900px;
+}
+
+#paintCanvas {
+    display: block;
+    width: 100%;
+    height: 450px;
+    background: white;
+    border-radius: 10px;
+    cursor: crosshair;
+}
+/* PAINTING TOOLBAR */
+
+.paint-tools {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 25px auto;
+    padding: 20px;
+    max-width: 900px;
+    background: #fffaff;
+    border: 2px solid #e6d8f5;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(50, 30, 60, 0.08);
+}
+
+.paint-tools label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.paint-tools input[type="color"] {
+    width: 55px;
+    height: 35px;
+    border: none;
+    cursor: pointer;
+}
+
+.paint-tools input[type="range"] {
+    width: 100px;
+    accent-color: #b99bd8;
+}
+
+.paint-tools button {
+    background: #e6d8f5;
+    color: #211b25;
+    border: 1px solid #d4bce9;
+    border-radius: 20px;
+    padding: 11px 17px;
+}
+
+.paint-tools button:hover {
+    background: #f8dce8;
+    opacity: 1;
+}
+/* PASTEL COLOUR PALETTE */
+.color-palette {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.color-palette .color-btn {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    padding: 0;
+    border: 2px solid white;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.color-palette .color-btn:hover {
+    transform: scale(1.2);
+    outline: 2px solid #d4bce9;
+}
+/* CUTE ART STAMPS */
+.stamp-palette {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.stamp-btn {
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border: 1px solid #e6d8f5;
+    border-radius: 12px;
+    background: #fff0f6;
+    color: #9b78bd;
+    font-size: 21px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.stamp-btn:hover {
+    background: #e6d8f5;
+    transform: translateY(-4px) rotate(-5deg);
+}
+
+/* 3D MOCHI */
+
+
+/* 3D MOCHI */
+
+#mochi-assistant {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    width: 170px;
+    z-index: 9999;
+    text-align: center;
+}
+
+#mochi-stage {
+    width: 170px;
+    height: 170px;
+}
+
+#mochi-canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+#mochi-message {
+    background: #ffffff;
+    color: #8065a8;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    box-shadow: 0 4px 20px #b99aff40;
+}
+
+/* MOCHI CHAT WINDOW */
+
+#mochi-chat {
+    position: fixed;
+    right: 25px;
+    bottom: 215px;
+    width: 320px;
+    height: 420px;
+    background: #fffaff;
+    border: 2px solid #e6d8f5;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(90, 60, 120, 0.18);
+    z-index: 9998;
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px) scale(0.96);
+    transition: 0.3s ease;
+}
+
+/* OPEN CHAT */
+
+#mochi-chat.mochi-chat-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+}
+
+/* CHAT HEADER */
+
+.mochi-chat-header {
+    background: #e6d8f5;
+    padding: 17px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.mochi-chat-header strong {
+    display: block;
+    color: #493451;
+    font-size: 17px;
+}
+
+.mochi-chat-header small {
+    display: block;
+    margin-top: 4px;
+    color: #8065a8;
+    font-size: 11px;
+}
+
+#mochi-close {
+    padding: 3px 9px;
+    background: transparent;
+    color: #493451;
+    font-size: 25px;
+    border-radius: 50%;
+}
+
+/* CHAT MESSAGES */
+
+#mochi-chat-messages {
+    flex: 1;
+    padding: 18px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.mochi-bubble {
+    max-width: 90%;
+    align-self: flex-start;
+    background: #f1e8fa;
+    color: #493451;
+    padding: 13px 15px;
+    border-radius: 18px 18px 18px 5px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* MESSAGE INPUT */
+
+#mochi-chat-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px;
+    border-top: 1px solid #eee2f7;
+    background: white;
+}
+
+#mochi-chat-input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 14px;
+    border: 1px solid #e6d8f5;
+    border-radius: 22px;
+    outline: none;
+    font-size: 12px;
+    background: #fffaff;
+    color: #493451;
+}
+
+#mochi-chat-input:focus {
+    border-color: #b99bd8;
+}
+
+#mochi-chat-form button {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+    background: #b99bd8;
+    color: white;
+    font-size: 20px;
+}
+
+/* MOBILE CHAT */
+
+@media (max-width: 480px) {
+    #mochi-chat {
+        right: 12px;
+        bottom: 205px;
+        width: calc(100% - 24px);
+        max-width: 340px;
+        height: 390px;
+    }
+}
+
+
+/* USER CHAT BUBBLES */
+
+.user-bubble {
+    align-self: flex-end;
+    background: #e6d8f5;
+    color: #493451;
+    border-radius: 18px 18px 5px 18px;
+    max-width: 85%;
+    text-align: left;
+}
+
+/* TIC TAC TOE GAME */
+
+.game-container {
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 25px;
+    text-align: center;
+    background: #fffaff;
+    border: 2px solid #e6d8f5;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(90, 60, 120, 0.12);
+}
+
+.game-container h3 {
+    color: #74558d;
+    margin-bottom: 8px;
+}
+
+.game-subtitle {
+    color: #a17da9;
+}
+
+.game-score {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    color: #76548e;
+    font-weight: bold;
+}
+
+#game-status {
+    color: #9a6eaa;
+    font-weight: bold;
+    margin: 18px;
+}
+
+.tic-tac-toe {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 9px;
+    max-width: 290px;
+    margin: 20px auto;
+}
+
+.game-cell {
+    aspect-ratio: 1;
+    border: 2px solid #e6d8f5;
+    border-radius: 15px;
+    background: #f8edf8;
+    font-size: 42px;
+    font-weight: bold;
+    color: #926bb0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.game-cell:hover {
+    background: #f0e1f5;
+    transform: scale(1.04);
+}
+
+.game-cell:disabled {
+    cursor: default;
+}
+
+.game-cell.winning-cell {
+    background: #f8dce8;
+    border-color: #d99bbd;
+}
+
+#restart-game {
+    background: #e6d8f5;
+    color: #59416e;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#restart-game:hover {
+    background: #d8c1ed;
+    transform: translateY(-2px);
+}
+
+.game-footer {
+    color: #b18cb9;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* LITTLE NOTES */
+
+.notes-container {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #fffaff;
+    border: 2px solid #e6d8f5;
+    border-radius: 22px;
+}
+
+#note-input {
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    border: 1px solid #e6d8f5;
+    border-radius: 14px;
+    background: #fcf7ff;
+    font-family: inherit;
+    font-size: 15px;
+    resize: vertical;
+}
+
+#save-note {
+    margin-top: 12px;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 20px;
+    background: #e6d8f5;
+    color: #59416e;
+    cursor: pointer;
+}
+
+.note-card {
+    margin-top: 15px;
+    padding: 15px;
+    background: #f8edf8;
+    border-radius: 14px;
+    overflow-wrap: anywhere;
+}
+
+.delete-note {
+    margin-top: 10px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 15px;
+    background: #f8dce8;
+    cursor: pointer;
+}

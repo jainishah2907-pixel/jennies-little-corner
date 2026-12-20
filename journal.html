@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Little Memory Journal ♡</title>
+
+    <link rel="stylesheet" href="journal.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="journal-header">
+        <a href="index.html" class="back-link">← Back to my little corner</a>
+        <span>✿ A LITTLE SPACE FOR ME ✿</span>
+    </header>
+
+    <main class="journal">
+
+        <!-- INTRO -->
+        <section class="welcome">
+            <p class="eyebrow">MY PERSONAL SCRAPBOOK</p>
+            <h1>The Little Memory Journal <span>♡</span></h1>
+            <p>A place for thoughts, dreams, memories and everything in between.</p>
+            <div class="decoration">✧ ·˚ ༘ ⋆｡♡˚</div>
+        </section>
+
+        <!-- MOOD TRACKER -->
+        <section class="paper mood-section">
+            <div class="tape"></div>
+            <p class="section-label">01 — TODAY'S LITTLE FEELING</p>
+            <h2>How are you feeling today?</h2>
+
+            <div class="mood-options">
+                <button class="mood-btn" data-mood="Happy">😊<span>Happy</span></button>
+                <button class="mood-btn" data-mood="Excited">🥳<span>Excited</span></button>
+                <button class="mood-btn" data-mood="Peaceful">🌷<span>Peaceful</span></button>
+                <button class="mood-btn" data-mood="Tired">😴<span>Tired</span></button>
+                <button class="mood-btn" data-mood="Confused">🥲<span>Confused</span></button>
+                <button class="mood-btn" data-mood="Sad">🌧️<span>Sad</span></button>
+            </div>
+
+            <p id="mood-message">Choose the mood that feels like you today ♡</p>
+        </section>
+
+        <!-- DIARY -->
+        <section class="paper diary-section">
+            <div class="tape pink-tape"></div>
+            <p class="section-label">02 — DEAR DIARY</p>
+            <h2>Dear Diary,</h2>
+            <p class="helper-text">You don't have to make sense. Just write.</p>
+
+            <form id="diary-form">
+                <input type="text" id="diary-title"
+                    placeholder="Give today's entry a little title...">
+
+                <textarea id="diary-text"
+                    placeholder="Today, I want to remember..."></textarea>
+
+                <button type="submit" class="main-button">Save my entry ♡</button>
+            </form>
+
+            <div id="diary-list" class="diary-list"></div>
+        </section>
+
+        <!-- STICKY NOTES -->
+        <section class="sticky-section">
+            <div class="section-heading">
+                <p class="section-label">03 — RANDOM LITTLE THOUGHTS</p>
+                <h2>My Sticky Note Wall ✿</h2>
+                <p>Ideas, reminders, plans and random thoughts.</p>
+            </div>
+
+            <form id="sticky-form" class="sticky-form">
+                <textarea id="sticky-input"
+                    placeholder="Write a little thought..."></textarea>
+
+                <div class="sticky-controls">
+                    <select id="sticky-color">
+                        <option value="yellow">Butter yellow</option>
+                        <option value="pink">Soft pink</option>
+                        <option value="lavender">Lavender</option>
+                        <option value="green">Mint green</option>
+                    </select>
+
+                    <button type="submit" class="main-button">Pin it ✿</button>
+                </div>
+            </form>
+
+            <div id="sticky-list" class="sticky-wall"></div>
+        </section>
+
+        <!-- MEMORY WALL -->
+        
+<form id="memory-form">
+
+    <input type="text" id="memory-title"
+        placeholder="Give this memory a title..." required>
+
+    <textarea id="memory-text"
+        placeholder="Write a little story about this moment..."></textarea>
+
+    <label class="upload-label" for="memory-image">
+        📸 Choose a photo for your scrapbook
+    </label>
+
+    <input type="file" id="memory-image" accept="image/*">
+
+    <button type="submit" class="main-button">
+        Add to my memory wall ♡
+    </button>
+
+</form>
+
+
+</body>
+</html>
